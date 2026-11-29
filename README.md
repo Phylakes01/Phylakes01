@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Jeremiah%20Temporado&fontSize=42&fontColor=ffffff&desc=IT%20Student%20%7C%20Robotics%20%26%20IoT&descSize=20&descAlignY=68&animation=fadeIn" width="100%" alt="Jeremiah Temporado Header" />
+<img src="./assets/banner.svg" width="100%" alt="Jeremiah Temporado — IT Student | Robotics & IoT" />
+
+<br />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=IT+Student+%7C+Robotics+%26+IoT;Embedded+Systems%2C+Arduino+%26+ESP32%2FESP8266;Android+(Kotlin)+%26+Full-Stack+Web" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=IT+Student+%7C+Robotics+%26+IoT;Embedded+Systems%2C+Arduino+%26+ESP32%2FESP8266;Android+(Kotlin)+%26+Full-Stack+Web" alt="Typing SVG" />
 </a>
 
 Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and full-stack web applications.
@@ -109,18 +111,16 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Phylakes01&theme=tokyonight" width="95%" alt="Phylakes01 Profile Summary & Contribution Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Phylakes01&theme=tokyonight" width="92%" alt="Phylakes01 Profile Summary & Contribution Graph" />
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=Phylakes01&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="Phylakes01 GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phylakes01&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Phylakes01 Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Phylakes01&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Phylakes01 GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phylakes01&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Phylakes01 Top Languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Phylakes01&theme=tokyonight&hide_border=true" height="175" alt="Phylakes01 GitHub Streak" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Phylakes01&theme=tokyonight&utcOffset=8" height="175" alt="Phylakes01 Productive Time" />
+<img src="https://streak-stats.demolab.com?user=Phylakes01&theme=tokyonight&hide_border=true" height="170" alt="Phylakes01 GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Phylakes01&theme=tokyonight&utcOffset=8" height="170" alt="Phylakes01 Productive Time" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer Wave" />
