@@ -29,7 +29,7 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/Phylakes01/IOT-Smart-watch">
-        <img src="https://raw.githubusercontent.com/Phylakes01/IOT-Smart-watch/main/Documentation%20Picture_/20260209_225043.jpg" height="185" alt="IoT Smartwatch Hardware Prototype" />
+        <img src="./assets/iot-smartwatch-showcase.jpg" height="185" alt="IoT Smartwatch Hardware Prototype" />
       </a>
       <br />
       <b><a href="https://github.com/Phylakes01/IOT-Smart-watch">IoT Smartwatch</a></b>
