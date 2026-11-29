@@ -49,7 +49,7 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/Phylakes01/Smart-Trashbin">
-        <img src="https://raw.githubusercontent.com/Phylakes01/Smart-Trashbin/main/docs/images/prototype-1.jpg" height="185" alt="Smart Trashbin 3-Compartment Prototype" />
+        <img src="https://raw.githubusercontent.com/Phylakes01/Smart-Trashbin/main/docs/images/full-assembly.jpg" height="185" alt="Smart Trashbin Full-Assembly Prototype" />
       </a>
       <br />
       <b><a href="https://github.com/Phylakes01/Smart-Trashbin">Smart Trashbin</a></b>
