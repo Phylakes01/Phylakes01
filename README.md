@@ -18,32 +18,43 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
 
 <table width="100%">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm">
-        <img src="https://raw.githubusercontent.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm/main/3d_Model_Preview.gif" height="170" alt="Pick and Place Color-Sorting Robotic Arm 3D Preview" />
+        <img src="https://raw.githubusercontent.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm/main/3d_Model_Preview.gif" height="185" alt="Pick and Place Color-Sorting Robotic Arm 3D Preview" />
       </a>
       <br />
       <b><a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm">Pick &amp; Place Color-Sorting Robotic Arm</a></b>
       <br />
       <sub>4-DOF Robotic Arm · Inverse Kinematics · TCS34725</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://github.com/Phylakes01/IOT-Smart-watch">
-        <img src="https://raw.githubusercontent.com/Phylakes01/IOT-Smart-watch/main/Documentation%20Picture_/20260209_225043.jpg" height="170" alt="IoT Smartwatch Hardware Prototype" />
+        <img src="https://raw.githubusercontent.com/Phylakes01/IOT-Smart-watch/main/Documentation%20Picture_/20260209_225043.jpg" height="185" alt="IoT Smartwatch Hardware Prototype" />
       </a>
       <br />
       <b><a href="https://github.com/Phylakes01/IOT-Smart-watch">IoT Smartwatch</a></b>
       <br />
       <sub>ESP32 · MAX30102 · OLED · Telegram Bot</sub>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://github.com/Phylakes01/Pill-Dispenser">
-        <img src="https://raw.githubusercontent.com/Phylakes01/Pill-Dispenser/main/Images%20Documentation/0ebffeaf-9e9e-408f-9700-7f26a9923a45.jpg" height="170" alt="Automated IoT Pill Dispenser Prototype" />
+        <img src="https://raw.githubusercontent.com/Phylakes01/Pill-Dispenser/main/Images%20Documentation/0ebffeaf-9e9e-408f-9700-7f26a9923a45.jpg" height="185" alt="Automated IoT Pill Dispenser Prototype" />
       </a>
       <br />
       <b><a href="https://github.com/Phylakes01/Pill-Dispenser">Automated Pill Dispenser</a></b>
       <br />
       <sub>ESP8266 · DS3231 RTC · 3-Servo Dispenser</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Phylakes01/Smart-Trashbin">
+        <img src="./assets/smart-trashbin-preview.svg" height="185" alt="Smart Trashbin System Overview" />
+      </a>
+      <br />
+      <b><a href="https://github.com/Phylakes01/Smart-Trashbin">Smart Trashbin</a></b>
+      <br />
+      <sub>Arduino · 3-Way Waste Sorting · Touchless Alcohol Spray · I2C LCD</sub>
     </td>
   </tr>
 </table>
@@ -57,6 +68,7 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
 | [**Pick & Place Color-Sorting Robotic Arm**](https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm) | 4-DOF pick-and-place robotic arm using geometric inverse kinematics, RGB color sensing, and ultrasonic detection | Arduino, C++, Inverse Kinematics, TCS34725, HC-SR04 | [Repository](https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm) |
 | [**IoT Smartwatch**](https://github.com/Phylakes01/IOT-Smart-watch) | ESP32-based smartwatch with MAX30102 heart-rate monitoring, NTC thermistor temperature sensing, OLED UI, and Telegram alerts | ESP32, C++, MAX30102, SSD1306 OLED, Telegram Bot | [Repository](https://github.com/Phylakes01/IOT-Smart-watch) |
 | [**Automated Pill Dispenser**](https://github.com/Phylakes01/Pill-Dispenser) | ESP8266 automated medication dispenser with DS3231 RTC, 3-servo dispenser, OLED clock/alarm, and Telegram notifications | ESP8266, C++, DS3231 RTC, Servo, SSD1306 OLED | [Repository](https://github.com/Phylakes01/Pill-Dispenser) |
+| [**Smart Trashbin**](https://github.com/Phylakes01/Smart-Trashbin) | Arduino automated waste segregation prototype (biodegradable, non-biodegradable, recyclable metal) with I2C LCD feedback and touchless ultrasonic alcohol spray | Arduino, C++, Ultrasonic, Servo, I2C LCD | [Repository](https://github.com/Phylakes01/Smart-Trashbin) |
 | [**T.R.E.E.C.O. Integrated**](https://github.com/Phylakes01/TREECO_Integrated) | Smart agriculture platform with ESP32 RS485 soil telemetry, PHP/MySQL dashboard, and Random Forest crop yield prediction | ESP32, RS485 Modbus, PHP, MySQL, Python (Random Forest) | [Repository](https://github.com/Phylakes01/TREECO_Integrated) |
 | [**Sonora Music**](https://github.com/Phylakes01/sonora-music) | Free, no-login Android music streaming player with playlists, offline downloads, synced lyrics, equalizer, and Picture-in-Picture | Kotlin, Jetpack Compose, Material 3, Media3 ExoPlayer, Coil | [Repository](https://github.com/Phylakes01/sonora-music) |
 | [**Tapmark NFC**](https://github.com/Phylakes01/tapmark-nfc) | Android NFC card inspector and Host Card Emulation (HCE) utility | Android, NFC, HCE, RFID | [Repository](https://github.com/Phylakes01/tapmark-nfc) |
@@ -66,7 +78,6 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
 ## More Projects
 
 - [**BABI's Mini Donut (`Donut-Shop`)**](https://github.com/Phylakes01/Donut-Shop) ([Live Demo](https://donut-shop-ebon.vercel.app)) — Responsive React + Vite promotional SPA with interactive store map and Gemini AI assistant
-- [**Smart-Trashbin**](https://github.com/Phylakes01/Smart-Trashbin) — Arduino automated waste segregation prototype with I2C LCD feedback and touchless ultrasonic alcohol spray
 - [**Hotel-Management-System-Python**](https://github.com/Phylakes01/Hotel-Management-System-Python) — Desktop hotel management application built with Python GUI and SQL database
 - [**Inventory-System**](https://github.com/Phylakes01/Inventory-System) — PHP & MySQL inventory management web application with sales tracking, analytics, and Gemini AI assistant
 
