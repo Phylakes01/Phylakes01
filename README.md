@@ -1,19 +1,3 @@
-<div align="center">
-
-<img src="./assets/banner.svg" width="100%" alt="Jeremiah Temporado — IT Student | Robotics & IoT" />
-
-<br />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=IT+Student+%7C+Robotics+%26+IoT;Embedded+Systems%2C+Arduino+%26+ESP32%2FESP8266;Android+(Kotlin)+%26+Full-Stack+Web" alt="Typing SVG" />
-</a>
-
-Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and full-stack web applications.
-
-</div>
-
----
-
 ## Hardware & Robotics Showcase
 
 <table width="100%">
