@@ -60,7 +60,7 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
   <tr>
     <td align="center" colspan="2">
       <a href="https://github.com/Phylakes01/TREECO_Integrated">
-        <img src="https://raw.githubusercontent.com/Phylakes01/TREECO_Integrated/main/docs/images/hardware/enclosure-top.jpg" height="185" alt="T.R.E.E.C.O. IoT Hardware Enclosure" />
+        <img src="https://raw.githubusercontent.com/Phylakes01/TREECO_Integrated/main/docs/images/hardware/enclosure-front.jpg" height="185" alt="T.R.E.E.C.O. IoT Hardware Enclosure" />
         <img src="https://raw.githubusercontent.com/Phylakes01/TREECO_Integrated/main/docs/images/dashboard/soil-dashboard.jpg" height="185" alt="T.R.E.E.C.O. Live Soil Dashboard" />
       </a>
       <br />
