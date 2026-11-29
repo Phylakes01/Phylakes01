@@ -57,6 +57,18 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
       <sub>Arduino · 3-Way Waste Sorting · Touchless Alcohol Spray · I2C LCD</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/Phylakes01/TREECO_Integrated">
+        <img src="https://raw.githubusercontent.com/Phylakes01/TREECO_Integrated/main/docs/images/hardware/enclosure-top.jpg" height="185" alt="T.R.E.E.C.O. IoT Hardware Enclosure" />
+        <img src="https://raw.githubusercontent.com/Phylakes01/TREECO_Integrated/main/docs/images/dashboard/soil-dashboard.jpg" height="185" alt="T.R.E.E.C.O. Live Soil Dashboard" />
+      </a>
+      <br />
+      <b><a href="https://github.com/Phylakes01/TREECO_Integrated">T.R.E.E.C.O. Integrated</a></b>
+      <br />
+      <sub>ESP32 RS485 Soil Telemetry · Random Forest Yield Prediction (R² 91.7%) · Live PHP/MySQL Dashboard</sub>
+    </td>
+  </tr>
 </table>
 
 ---
