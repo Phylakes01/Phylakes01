@@ -20,7 +20,7 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm">
-        <img src="https://raw.githubusercontent.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm/main/3d_Model_Preview.gif" height="185" alt="Pick and Place Color-Sorting Robotic Arm 3D Preview" />
+        <img src="./assets/robot-arm-showcase.jpg" height="185" alt="Pick and Place Color-Sorting Robotic Arm Hardware Build" />
       </a>
       <br />
       <b><a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm">Pick &amp; Place Color-Sorting Robotic Arm</a></b>
@@ -40,7 +40,7 @@ Building embedded systems, robotic mechanisms, IoT prototypes, Android apps, and
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/Phylakes01/Pill-Dispenser">
-        <img src="https://raw.githubusercontent.com/Phylakes01/Pill-Dispenser/main/Images%20Documentation/0ebffeaf-9e9e-408f-9700-7f26a9923a45.jpg" height="185" alt="Automated IoT Pill Dispenser Prototype" />
+        <img src="./assets/pill-dispenser-showcase.jpg" height="185" alt="Automated Pill Dispenser Hardware Build" />
       </a>
       <br />
       <b><a href="https://github.com/Phylakes01/Pill-Dispenser">Automated Pill Dispenser</a></b>
