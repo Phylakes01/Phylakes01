@@ -1,133 +1,105 @@
+# Jeremiah Temporado
+
+**Robotics · Embedded Systems · Software Development**
+
+I build hardware prototypes and the software that connects them: robotic systems, IoT devices, Android apps, and web applications. My projects span sensor integration, motion control, data dashboards, and everyday business tools.
+
+[Hardware & Robotics](#hardware--robotics-showcase) · [Software Projects](#software-projects) · [Technologies](#technologies--tools) · [All Repositories](https://github.com/Phylakes01?tab=repositories)
+
 ## Hardware & Robotics Showcase
+
+Physical builds with firmware, schematics, and project documentation.
+
+### T.R.E.E.C.O. — Integrated Smart Agriculture
+
+An ESP32 soil-monitoring system that connects RS485 sensor readings to a PHP/MySQL dashboard and a Random Forest crop-yield prediction model.
 
 <table width="100%">
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm">
-        <img src="./assets/robot-arm-showcase.jpg" height="185" alt="Pick and Place Color-Sorting Robotic Arm Hardware Build" />
-      </a>
-      <br />
-      <b><a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm">Pick &amp; Place Color-Sorting Robotic Arm</a></b>
-      <br />
-      <sub>4-DOF Robotic Arm · Inverse Kinematics · TCS34725</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Phylakes01/IOT-Smart-watch">
-        <img src="./assets/iot-smartwatch-showcase.jpg" height="185" alt="IoT Smartwatch Hardware Prototype" />
-      </a>
-      <br />
-      <b><a href="https://github.com/Phylakes01/IOT-Smart-watch">IoT Smartwatch</a></b>
-      <br />
-      <sub>ESP32 · MAX30102 · OLED · Telegram Bot</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Phylakes01/Pill-Dispenser">
-        <img src="./assets/pill-dispenser-showcase.jpg" height="185" alt="Automated Pill Dispenser Hardware Build" />
-      </a>
-      <br />
-      <b><a href="https://github.com/Phylakes01/Pill-Dispenser">Automated Pill Dispenser</a></b>
-      <br />
-      <sub>ESP8266 · DS3231 RTC · 3-Servo Dispenser</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Phylakes01/Smart-Trashbin">
-        <img src="https://raw.githubusercontent.com/Phylakes01/Smart-Trashbin/main/docs/images/full-assembly.jpg" height="185" alt="Smart Trashbin Full-Assembly Prototype" />
-      </a>
-      <br />
-      <b><a href="https://github.com/Phylakes01/Smart-Trashbin">Smart Trashbin</a></b>
-      <br />
-      <sub>Arduino · 3-Way Waste Sorting · Touchless Alcohol Spray · I2C LCD</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="28%">
       <a href="https://github.com/Phylakes01/TREECO_Integrated">
-        <img src="https://raw.githubusercontent.com/Phylakes01/TREECO_Integrated/main/docs/images/hardware/enclosure-front.jpg" height="185" alt="T.R.E.E.C.O. IoT Hardware Enclosure" />
-        <img src="https://raw.githubusercontent.com/Phylakes01/TREECO_Integrated/main/docs/images/dashboard/soil-dashboard.jpg" height="185" alt="T.R.E.E.C.O. Live Soil Dashboard" />
+        <img src="./assets/treeco-hardware-showcase.jpg" height="220" alt="T.R.E.E.C.O. prototype with ESP32, RS485 interface, and power supply inside its enclosure" />
       </a>
-      <br />
-      <b><a href="https://github.com/Phylakes01/TREECO_Integrated">T.R.E.E.C.O. Integrated</a></b>
-      <br />
-      <sub>ESP32 RS485 Soil Telemetry · Random Forest Yield Prediction (R² 91.7%) · Live PHP/MySQL Dashboard</sub>
+      <br /><sub>Sensor hardware</sub>
+    </td>
+    <td align="center" width="72%">
+      <a href="https://github.com/Phylakes01/TREECO_Integrated">
+        <img src="./assets/treeco-dashboard-showcase.jpg" width="100%" alt="T.R.E.E.C.O. web dashboard displaying soil measurements, sensor trends, and a harvest estimate" />
+      </a>
+      <br /><sub>Soil telemetry &amp; prediction dashboard</sub>
     </td>
   </tr>
 </table>
 
+**Built with:** ESP32 · RS485 / Modbus · PHP · MySQL · Python / Random Forest
+
+[Explore the project →](https://github.com/Phylakes01/TREECO_Integrated)
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>Color-Sorting Robotic Arm</h3>
+      <a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm">
+        <img src="./assets/robot-arm-showcase.jpg" height="200" alt="Arduino robotic arm with an ultrasonic sensor and three sorting baskets" />
+      </a>
+      <p>A six-servo pick-and-place arm that detects objects, identifies colors, and sorts them using calibrated joint motion.</p>
+      <p><sub>Arduino Uno · C++ · TCS34725 · HC-SR04</sub></p>
+      <a href="https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm"><b>Explore the project →</b></a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>IoT Smartwatch</h3>
+      <a href="https://github.com/Phylakes01/IOT-Smart-watch">
+        <img src="./assets/iot-smartwatch-showcase.jpg" height="200" alt="ESP32 smartwatch prototype worn on a wrist with its OLED pulse display visible" />
+      </a>
+      <p>A wearable prototype that displays pulse and temperature readings, synchronizes time, and sends Telegram alerts.</p>
+      <p><sub>ESP32 · FreeRTOS · MAX30102 · OLED</sub></p>
+      <a href="https://github.com/Phylakes01/IOT-Smart-watch"><b>Explore the project →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>Automated Pill Dispenser</h3>
+      <a href="https://github.com/Phylakes01/Pill-Dispenser">
+        <img src="./assets/pill-dispenser-showcase.jpg" height="200" alt="Pill dispenser prototype showing the servo mechanism, dispensing chute, and OLED clock" />
+      </a>
+      <p>A scheduled dispensing prototype with a three-servo mechanism, clock display, manual control, and Telegram notifications.</p>
+      <p><sub>ESP8266 · DS3231 RTC · Servo Control · OLED</sub></p>
+      <a href="https://github.com/Phylakes01/Pill-Dispenser"><b>Explore the project →</b></a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>Smart Waste-Sorting Bin</h3>
+      <a href="https://github.com/Phylakes01/Smart-Trashbin">
+        <img src="./assets/smart-trashbin-showcase.jpg" height="200" alt="Smart bin prototype with its sorting chute, sensors, and collection containers" />
+      </a>
+      <p>A sensor-driven prototype for three-way waste sorting, with LCD feedback and a touchless alcohol dispenser.</p>
+      <p><sub>Arduino · Proximity &amp; Moisture Sensors · I2C LCD</sub></p>
+      <a href="https://github.com/Phylakes01/Smart-Trashbin"><b>Explore the project →</b></a>
+    </td>
+  </tr>
+</table>
+
+## Software Projects
+
+Android apps, web interfaces, and desktop tools built around practical workflows.
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[Sonora Music](https://github.com/Phylakes01/sonora-music)** | Android music app with search, playlists, synchronized lyrics, and Picture-in-Picture playback. | Kotlin · Jetpack Compose · Media3 |
+| **[Tapmark NFC](https://github.com/Phylakes01/tapmark-nfc)** | Android tool for NFC card inspection and Host Card Emulation. Public repository contains screenshots, release notes, and [app downloads](https://github.com/Phylakes01/tapmark-nfc/releases). | Android · NFC · HCE |
+| **[Hotel Management System](https://github.com/Phylakes01/Hotel-Management-System-Python)** | Desktop application for reservations, checkout, billing receipts, housekeeping, and staff access. | Python · CustomTkinter · MySQL |
+| **[Inventory & Sales System](https://github.com/Phylakes01/Inventory-System)** | Web application for stock management, sales tracking, analytics, and a Gemini assistant. | PHP · MySQL · Bootstrap · Chart.js |
+| **[BABI's Mini Donut](https://github.com/Phylakes01/Donut-Shop)** | Responsive storefront with a menu, gallery, store map, and interactive assistant. [Live website →](https://donut-shop-ebon.vercel.app) | React · Vite · Leaflet |
+| **[HomeNet Monitor](https://github.com/Phylakes01/home-network-monitor)** | Local network dashboard with device checks, interactive wiring topology, and outage simulation. | JavaScript · Node.js · HTML / CSS |
+
+## Technologies & Tools
+
+| Area | Technologies used across my projects |
+| :--- | :--- |
+| **Robotics & embedded** | Arduino · ESP32 · ESP8266 · C++ · FreeRTOS · Servo control |
+| **Sensors & connectivity** | I2C · RS485 / Modbus · NFC · Wi-Fi · Telegram Bot API |
+| **Mobile & desktop** | Kotlin · Jetpack Compose · Android · Python · CustomTkinter |
+| **Web & data** | React · JavaScript · Vite · PHP · MySQL · Chart.js · Random Forest |
+
 ---
 
-## Featured Projects
-
-| Project | Focus | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| [**Pick & Place Color-Sorting Robotic Arm**](https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm) | 4-DOF pick-and-place robotic arm using geometric inverse kinematics, RGB color sensing, and ultrasonic detection | Arduino, C++, Inverse Kinematics, TCS34725, HC-SR04 | [Repository](https://github.com/Phylakes01/Pick_and_Place_Color_Sorting_Object_RobotArm) |
-| [**IoT Smartwatch**](https://github.com/Phylakes01/IOT-Smart-watch) | ESP32-based smartwatch with MAX30102 heart-rate monitoring, NTC thermistor temperature sensing, OLED UI, and Telegram alerts | ESP32, C++, MAX30102, SSD1306 OLED, Telegram Bot | [Repository](https://github.com/Phylakes01/IOT-Smart-watch) |
-| [**Automated Pill Dispenser**](https://github.com/Phylakes01/Pill-Dispenser) | ESP8266 automated medication dispenser with DS3231 RTC, 3-servo dispenser, OLED clock/alarm, and Telegram notifications | ESP8266, C++, DS3231 RTC, Servo, SSD1306 OLED | [Repository](https://github.com/Phylakes01/Pill-Dispenser) |
-| [**Smart Trashbin**](https://github.com/Phylakes01/Smart-Trashbin) | Arduino automated waste segregation prototype (biodegradable, non-biodegradable, recyclable metal) with I2C LCD feedback and touchless ultrasonic alcohol spray | Arduino, C++, Ultrasonic, Servo, I2C LCD | [Repository](https://github.com/Phylakes01/Smart-Trashbin) |
-| [**T.R.E.E.C.O. Integrated**](https://github.com/Phylakes01/TREECO_Integrated) | Smart agriculture platform with ESP32 RS485 soil telemetry, PHP/MySQL dashboard, and Random Forest crop yield prediction | ESP32, RS485 Modbus, PHP, MySQL, Python (Random Forest) | [Repository](https://github.com/Phylakes01/TREECO_Integrated) |
-| [**Sonora Music**](https://github.com/Phylakes01/sonora-music) | Free, no-login Android music streaming player with playlists, offline downloads, synced lyrics, equalizer, and Picture-in-Picture | Kotlin, Jetpack Compose, Material 3, Media3 ExoPlayer, Coil | [Repository](https://github.com/Phylakes01/sonora-music) |
-| [**Tapmark NFC**](https://github.com/Phylakes01/tapmark-nfc) | Android NFC card inspector and Host Card Emulation (HCE) utility | Android, NFC, HCE, RFID | [Repository](https://github.com/Phylakes01/tapmark-nfc) |
-
----
-
-## More Projects
-
-- [**BABI's Mini Donut (`Donut-Shop`)**](https://github.com/Phylakes01/Donut-Shop) ([Live Demo](https://donut-shop-ebon.vercel.app)) — Responsive React + Vite promotional SPA with interactive store map and Gemini AI assistant
-- [**Hotel-Management-System-Python**](https://github.com/Phylakes01/Hotel-Management-System-Python) — Desktop hotel management application built with Python GUI and SQL database
-- [**Inventory-System**](https://github.com/Phylakes01/Inventory-System) — PHP & MySQL inventory management web application with sales tracking, analytics, and Gemini AI assistant
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Robotics & Embedded / IoT**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![ESP8266](https://img.shields.io/badge/ESP8266-0F172A?style=for-the-badge&logo=espressif&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Inverse Kinematics](https://img.shields.io/badge/Inverse_Kinematics-1E293B?style=for-the-badge)
-![RS485 Modbus](https://img.shields.io/badge/RS485_Modbus-334155?style=for-the-badge)
-
-**Mobile & Programming**
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Web & Databases**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
----
-
-## GitHub Analytics & Activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Phylakes01&theme=tokyonight" width="92%" alt="Phylakes01 Profile Summary & Contribution Graph" />
-
-<br /><br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=Phylakes01&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Phylakes01 GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phylakes01&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Phylakes01 Top Languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=Phylakes01&theme=tokyonight&hide_border=true" height="170" alt="Phylakes01 GitHub Streak" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Phylakes01&theme=tokyonight&utcOffset=8" height="170" alt="Phylakes01 Productive Time" />
-
-</div>
+[Browse all repositories →](https://github.com/Phylakes01?tab=repositories)
